@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pneumonia Detection AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        .hero {
+            max-width: 800px;
+            margin: 100px auto;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        .hero a {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 30px;
+            font-size: 18px;
+            background: #27ae60;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+
+        .hero a:hover {
+            background: #219150;
+        }
+
+        body {
+            background: linear-gradient(to right, #34495e, #2ecc71);
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>AI-Powered Pneumonia Detection</h1>
+        <p>This web app uses deep learning (VGG16 model) to detect signs of pneumonia in chest X-ray images. Pneumonia is a serious lung infection, and early detection can save lives.</p>
+        <p>Upload a chest X-ray to get an instant AI-based diagnosis.</p>
+        <a href="{{ url_for('diagnose') }}">Start Diagnosis</a>
+    </div>
+</body>
+</html>
